@@ -14,7 +14,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8
 https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8
 
 #EXTINF:-1 tvg-id="channel05" tvg-logo="https://i.ibb.co/qYZMxwDy/Jamuna-TV-HD.png" group-title="News",Jamuna TV
-http://redforce.live:8082/JAMUNA.TV/index.m3u8?token=bbcf32c3fa847453a4f7245b46d7c0701203af47-61cc985127adb7a927afef173a3b8cdc-1792372328-1792361528&remote=no_check_ip
+http://redforce.live:8082/JAMUNA.TV/index.m3u8?token=59dbd4228c61cc3e4cb84c3b3287ff37ac039c13-a6489e6c03140277ffc6763f50e6cec9-1792458815-1792448015&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel06" tvg-logo="https://i.ibb.co/s9t4Y4zL/Somoy-TV-HD.jpg" group-title="News",Somoy TV
 http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsA6fQ9rYOZHlp_qa_3KxN_5M/m3u8
@@ -23,7 +23,7 @@ http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsA6fQ9rYOZHlp_qa_3KxN_5M/m3u8
 https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8
 
 #EXTINF:-1 tvg-id="channel08" tvg-logo="https://i.ibb.co/GfdDpdph/Independent-TV-HD.jpg" group-title="News",Independent Television
-http://redforce.live:8082/INDEPENDENT.TV/index.m3u8?token=8f1b7cbe5ccee2e9718a4516249adef4a0bca7e1-f531b3b9c5a116cdf38fa40d2157668b-1792372349-1792361549&remote=no_check_ip
+http://redforce.live:8082/INDEPENDENT.TV/index.m3u8?token=836bd1823856f850fa474ef7442cce7022f8e1b4-b3877dedcf236d17b45caa437b6ce64b-1792458861-1792448061&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel09" tvg-logo="https://i.ibb.co/4nVKVGMw/News-24-HD.jpg" group-title="News",News24
 https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.m3u8
@@ -50,25 +50,25 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1715/output/index.m3u8
 https://example.com/live/channel16.m3u8
 
 #EXTINF:-1 tvg-id="channel17" tvg-logo="https://i.ibb.co/276cHmXt/Masranga-HD.jpg" group-title="Entertainment",Maasranga TV
-http://redforce.live:8082/MASRANGA.TV.HD/index.m3u8?token=820386a9ef15528a31c415abb3244b6ced80cfca-9b6539a53a659113efeaef8c2af87f1a-1792372403-1792361603&remote=no_check_ip
+http://redforce.live:8082/MASRANGA.TV.HD/index.m3u8?token=90d7b7648a0c02e694e555376fb5663b88383fb0-ea49f8dd9cccc49a2b289a5e19ed8a23-1792458879-1792448079&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel18" tvg-logo="https://i.ibb.co/QqfsD7D/Deepto-TV-HD.png" group-title="Entertainment",Deepto TV
-http://redforce.live:8082/ATN.BANGLA.HD/index.m3u8?token=874e5eb86e5261df4239951b3aaaff62cf7a0732-b99b4b2b408a338791fcf47497b58ae3-1792372433-1792361633&remote=no_check_ip
+http://redforce.live:8082/ATN.BANGLA.HD/index.m3u8?token=49ba852a0bd8719dbf112d76b26ec881ff902459-14c9f998422ad87cbd2ed7eb36d2c839-1792458900-1792448100&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel19" tvg-logo="https://i.ibb.co/VyvR003/Zee-Bangla-HD.png" group-title="Entertainment",Zee Bangla
-http://redforce.live:8082/ZEE.BANGLA.HD/index.m3u8?token=2e1feaf799cf42f29d23a8e8d925f64a81c4278e-e3589812f9ac55c24d9eb84b5fbf043d-1792372452-1792361652&remote=no_check_ip
+http://redforce.live:8082/ZEE.BANGLA.HD/index.m3u8?token=bf647b82043b431470d600f049a59a3d5a1acd2c-f86f494b64df69d02717f8003df7144a-1792458920-1792448120&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel20" tvg-logo="https://i.ibb.co/h1JpTBt0/Star-Jalsha-HD.png" group-title="Entertainment",Star Jalsha
-http://redforce.live:8082/STAR.JALSHA.HD/index.m3u8?token=a1cef4c1d97920e43a03f96e11f3ad0ed8f03a6d-08b317930a32a488a517b004d171428c-1792372471-1792361671&remote=no_check_ip
+http://redforce.live:8082/STAR.JALSHA.HD/index.m3u8?token=87c4f5e3352075efae32d22137675e88e13fe52b-da2cf98a5c8b83619e3a7da464b98822-1792458942-1792448142&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel21" tvg-logo="https://i.ibb.co/xt5s3Gmd/Colors-Bangla-HD.jpg" group-title="Entertainment",Colors Bangla
-http://redforce.live:8082/COLORS.BANGLA.HD/index.m3u8?token=e02ec8929be77488383dcfdcb5566ae9927e6d34-65177a39022a77346424b0ca80ef2796-1792372492-1792361692&remote=no_check_ip
+http://redforce.live:8082/COLORS.BANGLA.HD/index.m3u8?token=46a8cea55c59c75e3c23e4f5cf7dfdc4bb318949-9c30b89f07448211df2d4fb4e74277ed-1792458961-1792448161&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel22" tvg-logo="https://i.ibb.co/TBLkHghq/Sun-Bangla-HD.png" group-title="Entertainment",Sun Bangla
-http://redforce.live:8082/SUN.BANGLA.HD/index.m3u8?token=6e5cdca7a2000d182efc27d58ca4c28163e5d441-e15711b2e196df8cae27b361d28fe555-1792372509-1792361709&remote=no_check_ip
+http://redforce.live:8082/SUN.BANGLA.HD/index.m3u8?token=89f531e27f918361d6e3a33fe925bad2e956081f-c8e736e6074120d2b4ff4c81b29e2889-1792458978-1792448178&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel23" tvg-logo="https://i.ibb.co/pvT1B6mQ/Sony-Aath.jpg" group-title="Entertainment",Sony Aath
-http://redforce.live:8082/SONY.AAT/index.m3u8?token=b0f82ee707be304c437f7d499b1276b7db31b9ad-8c923367ff3c5552941cd105e1602c56-1792372526-1792361726&remote=no_check_ip
+http://redforce.live:8082/SONY.AAT/index.m3u8?token=1f296f8decc66acd6688b53ad5375764e52f40a2-3ada2a0f627ec639e8e6b07a1d69abaf-1792458995-1792448195&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel24" tvg-logo="https://i.ibb.co/7JqQV9zy/Enterr10-Bangla.jpg" group-title="Entertainment",Enterr10 Bangla
 https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
@@ -92,7 +92,7 @@ http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsA5QntX5KOHGwWaMn94p5Qmc/m3u8
 http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsAwhbGXKAQFXL5kzbaWAVNCA/m3u8
 
 #EXTINF:-1 tvg-id="channel31" tvg-logo="https://i.ibb.co/JWBX2HXt/Jalsha-Movies-HD.jpg" group-title="Movies",Jalsha Movies
-http://redforce.live:8082/JALSHA.MOVIES.HD/index.m3u8?token=47658cdd952cdaef6d602eef193abbffff9d84c8-00eb76ea7770737c23a0845848eb8e98-1792372542-1792361742&remote=no_check_ip
+http://redforce.live:8082/JALSHA.MOVIES.HD/index.m3u8?token=16577c792a945c5f90412dfdc5aec1d56907f5d7-f381964460e1503a36b559107ebb9ec8-1792459013-1792448213&remote=no_check_ip
 
 #EXTINF:-1 tvg-id="channel32" tvg-logo="https://i.ibb.co/HLs7GMKZ/Colors-Bangla-Cinema.png" group-title="Movies",Colors Bangla Cinema
 http://10.99.99.99:8082/COLORS.BANGLA.CINEMA/tracks-v1a1/mono.m3u8?token=a1524deae29744ecea893f42f43b0d8c608bb59c-fd43de9c92ad31103946fe0acaaa5461-1784396032-1784385232
